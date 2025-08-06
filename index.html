@@ -11,27 +11,23 @@
     integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy"
     crossorigin="anonymous"
   />
-  <script src="index.js"></script>
 </head>
 <body>
-  
+  <!-- Menú Superior -->
   <header class="top-menu">
     <img src="logo.jpeg" alt="Logo" class="logo" />
     <h1 class="brand">Boilers Solares MX</h1>
     <button class="menu-toggle"><i class="fas fa-bars"></i> Menú</button>
-<section class="navs">
-  <div>
-  <nav class="nav">
+    <nav class="nav">
       <a href="index.html">Inicio</a>
       <a href="index.html#productos">Productos</a>
       <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#videos">Videos</a>
       <a href="index.html#contacto">Contacto</a>
-  </nav>
-  </div>
-  </section>
+    </nav>
   </header>
 
-  
+  <!-- Hero -->
   <section class="hero">
     <div class="hero-text">
       <h2>Soluciones en Boilers Solares</h2>
@@ -40,29 +36,26 @@
     </div>
   </section>
 
-  
+  <!-- Productos -->
   <section id="productos" class="section productos">
     <h2 class="section-title">Nuestros Boilers Solares</h2>
     <div class="grid productos-grid">
-      
       <div class="card producto-card">
-        <img src="one.jpg" alt="Boiler Solar 150L" height="200" width="200" />
+        <img src="one.jpg" alt="Boiler Solar 150L" />
         <h3>Boiler Solar 150L</h3>
         <p>Alta eficiencia para familias grandes.</p>
         <a href="compra.html?product=Boiler%20150L" class="btn-secondary">
-        <i class="fas fa-shopping-cart"></i> Comprar
+          <i class="fas fa-shopping-cart"></i> Comprar
         </a>
       </div>
-      
       <div class="card producto-card">
         <img src="two.jpeg" alt="Boiler Solar 200L" />
         <h3>Boiler Solar 200L</h3>
         <p>Mayor capacidad y durabilidad.</p>
-        <a href="compra.html?product=Boiler%20150L" class="btn-secondary">
-        <i class="fas fa-shopping-cart"></i> Comprar
+        <a href="compra.html?product=Boiler%20200L" class="btn-secondary">
+          <i class="fas fa-shopping-cart"></i> Comprar
         </a>
       </div>
-      <!-- Agrega más tarjetas según necesites -->
     </div>
   </section>
 
@@ -100,6 +93,27 @@
     </div>
   </section>
 
+  <!-- Videos de Muestra -->
+  <section id="videos" class="section videos">
+    <h2 class="section-title">Videos de Muestra</h2>
+    <div class="grid videos-grid">
+      <div class="video-card">
+        <video controls>
+          <source src="videos/demo1.mp4" type="video/mp4">
+          Tu navegador no soporta el elemento <code>video</code>.
+        </video>
+        <p>Instalación de boiler solar</p>
+      </div>
+      <div class="video-card">
+        <video controls>
+          <source src="videos/demo2.mp4" type="video/mp4">
+          Tu navegador no soporta el elemento <code>video</code>.
+        </video>
+        <p>Reparación de tuberías</p>
+      </div>
+    </div>
+  </section>
+
   <!-- Contacto -->
   <footer id="contacto" class="section contacto">
     <h2 class="section-title">Contáctanos</h2>
@@ -112,5 +126,8 @@
     </div>
     <p class="copyright">&copy; 2025 Boilers Solares MX</p>
   </footer>
+
+  <!-- JS al final -->
+  <script src="index.js"></script>
 </body>
 </html>
